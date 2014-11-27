@@ -45,3 +45,38 @@ The environment requirements to correctly install and deploy liveMediaStreamer.
     --enable-libvpx
     make
     make install
+
+## OpenCV
+    wget https://github.com/Itseez/opencv/archive/3.0.0-beta.zip
+    unzip 3.0.0-beta.zip
+    cd opencv-3.0.0-beta
+    cmake .
+    make
+    make install
+
+## Live555
+    wget http://www.live555.com/liveMedia/public/live555-latest.tar.gz
+    tar xaf live555-latest.tar.gz
+    cd live
+    ./genMakefiles linux-with-shared-libraries 
+    make
+    make install
+
+# **Live Media Streamer**
+## i2dash
+Internal dependency
+
+    git clone https://github.com/ua-i2cat/libi2dash.git
+    cd libi2dash
+    git checkout i2libdash
+    make 
+    make lib
+    make install-lib
+
+## liveMediaStreamer
+
+    git clone https://github.com/ua-i2cat/livemediastreamer.git
+    cd livemediastreamer
+    ./autogen.sh
+    make
+    make install
