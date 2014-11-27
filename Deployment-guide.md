@@ -1,4 +1,4 @@
-In order to deploy and use liveMediaStreamer, it is necessary to use Live Media Streamer WebGUI  [[https://github.com/ua-i2cat/liveMediaStreamerWebGUI]].
+In order to deploy and use liveMediaStreamer, it is necessary to use Live Media Streamer WebGUI  ([[https://github.com/ua-i2cat/liveMediaStreamerWebGUI]]).
 
 Moreover, UDP kernel buffers MUST be modified in order to support high bit rate data (for example Full HD video).
 
