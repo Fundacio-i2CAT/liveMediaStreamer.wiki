@@ -71,8 +71,7 @@ The environment requirements to correctly install and deploy liveMediaStreamer.
     make install
 
 # **Live Media Streamer**
-## i2dash
-Internal dependency
+**i2dash**
 
     git clone https://github.com/ua-i2cat/libi2dash.git
     cd libi2dash
@@ -81,7 +80,7 @@ Internal dependency
     make lib
     make install-lib
 
-## liveMediaStreamer
+**liveMediaStreamer**
 
     git clone https://github.com/ua-i2cat/livemediastreamer.git
     cd livemediastreamer
