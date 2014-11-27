@@ -4,6 +4,8 @@ The environment requirements to correctly install and deploy liveMediaStreamer.
 * Ubuntu 14.04 x64
 * g++4.8 compiler
 
+NOTE: default (and recommended) installation path is _/usr/local/_
+
 # **Third-party libraries**
 ## FFMPEG
 **Basic dependencies**
