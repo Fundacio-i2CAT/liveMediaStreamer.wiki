@@ -22,7 +22,7 @@ NOTE: default (and recommended) installation path is _/usr/local/_
     cd yasm-1.3.0
     ./configure
     make
-    make install
+    sudo make install
 
 **x264**
 
@@ -31,7 +31,7 @@ NOTE: default (and recommended) installation path is _/usr/local/_
     cd x264-snapshot
     ./configure --enable-shared
     make
-    make install
+    sudo make install
 
 **libmp3lame**
 
@@ -54,7 +54,7 @@ NOTE: default (and recommended) installation path is _/usr/local/_
     --enable-libx264 --enable-nonfree --enable-shared --enable-libopus --enable-libmp3lame \
     --enable-libvpx
     make
-    make install
+    sudo make install
 
 ## OpenCV
     wget https://github.com/Itseez/opencv/archive/3.0.0-beta.zip
@@ -62,7 +62,7 @@ NOTE: default (and recommended) installation path is _/usr/local/_
     cd opencv-3.0.0-beta
     cmake .
     make
-    make install
+    sudo make install
 
 ## Live555
     wget http://www.live555.com/liveMedia/public/live555-latest.tar.gz
@@ -70,7 +70,7 @@ NOTE: default (and recommended) installation path is _/usr/local/_
     cd live
     ./genMakefiles linux-with-shared-libraries 
     make
-    make install
+    sudo make install
 
 # **Live Media Streamer**
 **i2dash**
@@ -80,7 +80,7 @@ NOTE: default (and recommended) installation path is _/usr/local/_
     git checkout i2libdash
     make 
     make lib
-    make install-lib
+    sudo make install-lib
 
 **liveMediaStreamer**
 
@@ -88,4 +88,4 @@ NOTE: default (and recommended) installation path is _/usr/local/_
     cd livemediastreamer
     ./autogen.sh
     make
-    make install
+    sudo make install
