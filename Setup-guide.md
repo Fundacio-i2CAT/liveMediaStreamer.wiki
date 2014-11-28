@@ -97,3 +97,5 @@ NOTE: default (and recommended) installation path is _/usr/local/_
     ./autogen.sh
     make
     sudo make install
+
+You can now follow up with the [Deplyment guide]
