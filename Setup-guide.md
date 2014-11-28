@@ -98,4 +98,4 @@ NOTE: default (and recommended) installation path is _/usr/local/_
     make
     sudo make install
 
-You can now follow up with the [Deplyment guide]
+You can now follow up with the [Deployment guide](/Deployment-guide)
