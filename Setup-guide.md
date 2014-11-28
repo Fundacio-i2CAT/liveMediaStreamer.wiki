@@ -4,7 +4,7 @@ The environment requirements to correctly install and deploy liveMediaStreamer.
 * Ubuntu 14.04 x64
 * g++4.8 compiler
 * It is highly recommended to uninstall _apt_ versions of:
-    * libav libraries (libavutil, libavformat, libavcodec, libavfilter, libavdevice, libswscale, libavresample)
+    * Libav libraries (libavutil, libavformat, libavcodec, libavfilter, libavdevice, libswscale, libavresample)
     * OpenCV (libopencv-dev)
     * LiveMedia (liblivemedia-dev)
     * x264 (libx264-dev)
