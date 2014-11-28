@@ -3,6 +3,8 @@
 The environment requirements to correctly install and deploy liveMediaStreamer.
 * Ubuntu 14.04 x64
 * g++4.8 compiler
+* It is highly recommended to uninstall _apt_ versions of:
+    * asdfasdf 
 
 NOTE: default (and recommended) installation path is _/usr/local/_
 
