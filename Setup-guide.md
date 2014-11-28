@@ -77,6 +77,9 @@ NOTE: default (and recommended) installation path is _/usr/local/_
     make
     sudo make install
 
+## Log4cplus
+    sudo apt-get install liblog4cplus-dev
+
 # **Live Media Streamer**
 **i2dash**
 
