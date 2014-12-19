@@ -31,9 +31,8 @@ NOTE: default (and recommended) installation path is _/usr/local/_
 
 **x264**
 
-    wget http://download.videolan.org/pub/x264/snapshots/last_x264.tar.bz2
-    tar xjvf last_x264.tar.bz2
-    cd x264-snapshot
+    git clone git://git.videolan.org/x264.git
+    cd x264
     ./configure --enable-shared
     make
     sudo make install
