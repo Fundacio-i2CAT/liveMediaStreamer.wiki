@@ -51,9 +51,9 @@ NOTE: default (and recommended) installation path is _/usr/local/_
 
 **FFMPEG**
 
-    wget http://ffmpeg.org/releases/ffmpeg-2.4.1.tar.bz2
-    tar xjvf ffmpeg-2.4.1.tar.bz2
-    cd ffmpeg-2.4.1
+    wget http://ffmpeg.org/releases/ffmpeg-2.5.4.tar.bz2
+    tar xjvf ffmpeg-2.5.4.tar.bz2
+    cd ffmpeg-2.5.4
     ./configure --extra-libs="-ldl" --enable-gpl --enable-libass --enable-libtheora --enable-libvorbis \
     --enable-libx264 --enable-nonfree --enable-shared --enable-libopus --enable-libmp3lame \
     --enable-libvpx
