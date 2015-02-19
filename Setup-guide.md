@@ -18,7 +18,7 @@ NOTE: default (and recommended) installation path is _/usr/local/_
     sudo apt-get update
     sudo apt-get -y install git cmake autoconf automake build-essential libass-dev libgpac-dev \
     libsdl1.2-dev libtheora-dev libtool libva-dev libvdpau-dev libvorbis-dev libx11-dev \
-    libxext-dev libxfixes-dev pkg-config texi2html zlib1g-dev
+    libxext-dev libxfixes-dev pkg-config texi2html zlib1g-dev libcppunit-dev
 
 **Yasm**
 
