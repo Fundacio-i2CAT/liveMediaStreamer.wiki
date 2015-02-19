@@ -80,14 +80,6 @@ NOTE: default (and recommended) installation path is _/usr/local/_
     sudo apt-get install liblog4cplus-dev
 
 # **Live Media Streamer**
-**i2dash**
-
-    git clone https://github.com/ua-i2cat/libi2dash.git
-    cd libi2dash
-    git checkout i2libdash
-    make 
-    make lib
-    sudo make install-lib
 
 **liveMediaStreamer**
 
