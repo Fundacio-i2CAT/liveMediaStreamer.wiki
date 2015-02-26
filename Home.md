@@ -1,6 +1,6 @@
 Welcome to the liveMediaStreamer wiki!
 
 * [[Setup guide]]
- * alternatively you can build everything on your own [[Setup guide (manual build)]]
+ * [[Setup guide (manual build)]] alternate to build everything setp by step
 * [[Deployment guide]]
 
