@@ -79,6 +79,9 @@ NOTE: default (and recommended) installation path is _/usr/local/_
 ## Log4cplus
     sudo apt-get install liblog4cplus-dev
 
+## Tinyxml2
+    sudo apt-get install libtinyxml2-dev
+
 # **Live Media Streamer**
 
 **liveMediaStreamer**
