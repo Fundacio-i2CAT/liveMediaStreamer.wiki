@@ -5,9 +5,7 @@ The environment requirements to correctly install and deploy liveMediaStreamer.
 * g++4.8 compiler
 * It is highly recommended to uninstall _apt_ versions of:
     * Libav libraries (libavutil, libavformat, libavcodec, libavfilter, libavdevice, libswscale, libavresample)
-    * OpenCV (libopencv-dev)
     * LiveMedia (liblivemedia-dev)
-    * x264 (libx264-dev)
 
 NOTE: default (and recommended) installation path is _/usr/local/_
 
@@ -18,7 +16,8 @@ NOTE: default (and recommended) installation path is _/usr/local/_
     sudo apt-get update
     sudo apt-get -y install git cmake autoconf automake build-essential libass-dev libgpac-dev \
     libsdl1.2-dev libtheora-dev libtool libva-dev libvdpau-dev libvorbis-dev libx11-dev \
-    libxext-dev libxfixes-dev pkg-config texi2html zlib1g-dev libcppunit-dev
+    libxext-dev libxfixes-dev pkg-config texi2html zlib1g-dev libcppunit-dev \
+    liblog4cplus-dev libx264-dev libopencv-dev
 
 **Yasm**
 
@@ -26,14 +25,6 @@ NOTE: default (and recommended) installation path is _/usr/local/_
     tar xzvf yasm-1.3.0.tar.gz
     cd yasm-1.3.0
     ./configure
-    make
-    sudo make install
-
-**x264**
-
-    git clone git://git.videolan.org/x264.git
-    cd x264
-    ./configure --enable-shared
     make
     sudo make install
 
@@ -60,14 +51,6 @@ NOTE: default (and recommended) installation path is _/usr/local/_
     make
     sudo make install
 
-## OpenCV
-    wget https://github.com/Itseez/opencv/archive/3.0.0-beta.zip
-    unzip 3.0.0-beta.zip
-    cd opencv-3.0.0-beta
-    cmake .
-    make
-    sudo make install
-
 ## Live555
     wget http://www.live555.com/liveMedia/public/live555-latest.tar.gz
     tar xaf live555-latest.tar.gz
@@ -75,9 +58,6 @@ NOTE: default (and recommended) installation path is _/usr/local/_
     ./genMakefiles linux-with-shared-libraries 
     make
     sudo make install
-
-## Log4cplus
-    sudo apt-get install liblog4cplus-dev
 
 # **Live Media Streamer**
 
