@@ -19,9 +19,9 @@ Download the [i2CAT_dependencies.tar.bz](http://uadevsrv.i2cat.net:8083/job/i2CA
     apt-get update
     apt-get -y install git autoconf automake build-essential libtool pkg-config
     apt-get -y install libass-dev libtheora-dev libvorbis-dev libx264-dev libopus-dev libmp3lame-dev libvpx-dev
-    apt-get -y install liblog4cplus-dev libtinyxml2-dev
+    apt-get -y install liblog4cplus-dev libtinyxml2-dev libcppunit-dev
 
-    libgpac-dev libsdl1.2-dev libva-dev libvdpau-dev libx11-dev libxext-dev libxfixes-dev  texi2html zlib1g-dev libcppunit-dev
+    libgpac-dev libsdl1.2-dev libva-dev libvdpau-dev libx11-dev libxext-dev libxfixes-dev  texi2html zlib1g-dev 
 
 # **liveMediaStreamer**
 
