@@ -10,15 +10,15 @@ The environment requirements to correctly install and deploy liveMediaStreamer.
 NOTE: default (and recommended) installation path is _/usr/local/_
 
 # **Third-party libraries**
-Download the [i2CAT_dependencies](http://uadevsrv.i2cat.net:8083/job/i2CAT_dependencies/ws/i2CAT_dependencies.tar.bz) and untar to _/usr/local_.
+Download the [i2CAT_dependencies.tar.bz](http://uadevsrv.i2cat.net:8083/job/i2CAT_dependencies/ws/i2CAT_dependencies.tar.bz) and untar to _/usr/local_. Use [i2CAT_dependencies.md5](http://uadevsrv.i2cat.net:8083/job/i2CAT_dependencies/ws/i2CAT_dependencies.md5) to check file integrity.
 
-**liveMediaStreamer**
-Let's say you untared _i2CAT_dependencies_ to _/home/user/i2CAT_dependencies_
+    E.g. tar xf i2CAT_dependencies.tar.bz -C /usr/local/
+# **liveMediaStreamer**
 
     git clone https://github.com/ua-i2cat/livemediastreamer.git
     cd livemediastreamer
-    ./autogen.sh  --with-livemedia=/home/user/i2CAT_dependencies/ --with-ffmpeg=/home/user/i2CAT_dependencies/
-    LD_LIBRARY_PATH=/home/user/i2CAT_dependencies/lib make
+    ./autogen.sh
+    make
     sudo make install
 
 You can now follow up with the [[Deployment-guide|Deployment-guide]]
