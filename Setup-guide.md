@@ -4,8 +4,8 @@ The environment requirements to correctly install and deploy liveMediaStreamer.
 * Ubuntu 14.04 x64
 * g++4.8 compiler
 * It is highly recommended to uninstall _apt_ versions of:
-    * Libav libraries (libavutil, libavformat, libavcodec, libavfilter, libavdevice, libswscale, libavresample)
-    * LiveMedia (liblivemedia-dev)
+    * libavutil, libavformat, libavcodec, libavfilter, libavdevice, libswscale, libavresample
+    * liblivemedia-dev
 
 NOTE: default (and recommended) installation path is _/usr/local/_
 
@@ -17,7 +17,8 @@ NOTE: default (and recommended) installation path is _/usr/local/_
     sudo apt-get -y install git cmake autoconf automake build-essential libass-dev libgpac-dev \
     libsdl1.2-dev libtheora-dev libtool libva-dev libvdpau-dev libvorbis-dev libx11-dev \
     libxext-dev libxfixes-dev pkg-config texi2html zlib1g-dev libcppunit-dev \
-    liblog4cplus-dev libx264-dev libopencv-dev libtinyxml2-dev
+    liblog4cplus-dev libx264-dev libopencv-dev libtinyxml2-dev libmp3lame-dev libopus-dev \
+    libvpx-dev
 
 **Yasm**
 
@@ -27,18 +28,6 @@ NOTE: default (and recommended) installation path is _/usr/local/_
     ./configure
     make
     sudo make install
-
-**libmp3lame**
-
-    sudo apt-get install libmp3lame-dev
-
-**libopus**
-
-    sudo apt-get install libopus-dev
-
-**libvpx**
-
-    sudo apt-get install libvpx-dev
 
 **FFMPEG**
 
