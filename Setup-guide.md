@@ -60,7 +60,7 @@ NOTE: default (and recommended) installation path is _/usr/local/_
     make
     sudo make install
 
-## OpenCV
+## OpenCV (alternatively install libopencv-dev from ubuntu repos)
     wget https://github.com/Itseez/opencv/archive/3.0.0-beta.zip
     unzip 3.0.0-beta.zip
     cd opencv-3.0.0-beta
