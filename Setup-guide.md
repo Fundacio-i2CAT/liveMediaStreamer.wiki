@@ -1,10 +1,12 @@
+This is the express setup guide where 3rd party libraries are provided already build. You can fine tune this building process following the [Setup guide (manual build)](https://github.com/ua-i2cat/liveMediaStreamer/wiki/Setup-guide-%28manual-build%29) and changing library versions or compilation parameters as your convenience.
+
 # **Environment**
 
-The environment requirements to correctly install and deploy liveMediaStreamer.
+The environment requirements to correctly install and deploy liveMediaStreamer are:
 * Ubuntu 14.04 x64
 * g++4.8 compiler
 
-It is highly recommended to uninstall _libav_ and _livemedia_ reporitory libarries:
+It is highly recommended to uninstall _libav_ and _livemedia_ repository libraries:
 
     apt-get remove --purge libavutil* libavformat* libavcodec* libavfilter* libavdevice* libswscale* libavresample*
     apt-get remove --purge liblivemedia*
