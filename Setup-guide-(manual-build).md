@@ -86,6 +86,8 @@ NOTE: default (and recommended) installation path is _/usr/local/_
 
 **liveMediaStreamer**
 
+If you installed _ffmpeg_ or _live555_ on custom directories, you can add _--with-ffmpeg_ and _--with-livemedia_ respectively to the _./autogen.sh_ call in order to set the paths where _livemediastreamer_ build will look for them.
+
     git clone https://github.com/ua-i2cat/livemediastreamer.git
     cd livemediastreamer
     ./autogen.sh
