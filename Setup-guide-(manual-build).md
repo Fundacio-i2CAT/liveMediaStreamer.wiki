@@ -49,6 +49,17 @@ NOTE: default (and recommended) installation path is _/usr/local/_
 
     sudo apt-get install libvpx-dev
 
+**libfdk_aac**
+
+    sudo apt-get install unzip
+    wget -O fdk-aac.zip https://github.com/mstorsjo/fdk-aac/zipball/master
+    unzip fdk-aac.zip
+    cd mstorsjo-fdk-aac*
+    autoreconf -fiv
+    ./configure
+    make
+    sudo make install
+
 **FFMPEG**
 
     wget http://ffmpeg.org/releases/ffmpeg-2.5.4.tar.bz2
@@ -56,7 +67,7 @@ NOTE: default (and recommended) installation path is _/usr/local/_
     cd ffmpeg-2.5.4
     ./configure --extra-libs="-ldl" --enable-gpl --enable-libass --enable-libtheora --enable-libvorbis \
     --enable-libx264 --enable-nonfree --enable-shared --enable-libopus --enable-libmp3lame \
-    --enable-libvpx
+    --enable-libvpx --enable-libfdk_aac
     make
     sudo make install
 
