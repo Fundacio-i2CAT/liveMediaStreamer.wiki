@@ -18,24 +18,11 @@ NOTE: default (and recommended) installation path is _/usr/local/_
     sudo apt-get update
     sudo apt-get -y install git cmake autoconf automake build-essential libass-dev libgpac-dev \
     libsdl1.2-dev libtheora-dev libtool libva-dev libvdpau-dev libvorbis-dev libx11-dev \
-    libxext-dev libxfixes-dev pkg-config texi2html zlib1g-dev libcppunit-dev
-
-**Yasm**
-
-    wget http://www.tortall.net/projects/yasm/releases/yasm-1.3.0.tar.gz
-    tar xzvf yasm-1.3.0.tar.gz
-    cd yasm-1.3.0
-    ./configure
-    make
-    sudo make install
+    libxext-dev libxfixes-dev pkg-config texi2html zlib1g-dev libcppunit-dev yasm
 
 **x264**
 
-    git clone git://git.videolan.org/x264.git
-    cd x264
-    ./configure --enable-shared
-    make
-    sudo make install
+sudo apt-get install libx264-dev
 
 **libmp3lame**
 
@@ -51,14 +38,7 @@ NOTE: default (and recommended) installation path is _/usr/local/_
 
 **libfdk_aac**
 
-    sudo apt-get install unzip
-    wget -O fdk-aac.zip https://github.com/mstorsjo/fdk-aac/zipball/master
-    unzip fdk-aac.zip
-    cd mstorsjo-fdk-aac*
-    autoreconf -fiv
-    ./configure
-    make
-    sudo make install
+    sudo apt-get install libfdk-aac-dev
 
 **FFMPEG**
 
@@ -72,12 +52,7 @@ NOTE: default (and recommended) installation path is _/usr/local/_
     sudo make install
 
 ## OpenCV
-    wget https://github.com/Itseez/opencv/archive/3.0.0-beta.zip
-    unzip 3.0.0-beta.zip
-    cd opencv-3.0.0-beta
-    cmake .
-    make
-    sudo make install
+    sudo apt-get install libopencv-dev opencv-data
 
 ## Live555
     wget http://www.live555.com/liveMedia/public/live555-latest.tar.gz
