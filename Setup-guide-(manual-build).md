@@ -12,11 +12,11 @@ NOTE: default (and recommended) installation path is _/usr/local/_
 # **Third-party libraries**
 ## Dependencies
 
-`sudo apt-get update`
-`sudo apt-get -y install git cmake autoconf automake build-essential libass-dev \`
-`libtheora-dev libtool libvorbis-dev pkg-config zlib1g-dev libcppunit-dev yasm \ `
-`libx264-dev  libmp3lame-dev  libopus-dev libvpx-dev libfdk-aac-dev liblog4cplus-dev \`
-`libtinyxml2-dev opencv-data libopencv-dev`
+    sudo apt-get update
+    sudo apt-get -y install git cmake autoconf automake build-essential libass-dev \
+    libtheora-dev libtool libvorbis-dev pkg-config zlib1g-dev libcppunit-dev yasm \ 
+    libx264-dev  libmp3lame-dev  libopus-dev libvpx-dev libfdk-aac-dev liblog4cplus-dev \ 
+    libtinyxml2-dev opencv-data libopencv-dev
 
 ## FFMPEG
 
