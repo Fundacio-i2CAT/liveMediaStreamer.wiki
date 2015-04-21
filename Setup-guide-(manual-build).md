@@ -3,11 +3,9 @@
 The environment requirements to correctly install and deploy liveMediaStreamer.
 * Ubuntu 14.04 x64
 * g++4.8 compiler
-* It is highly recommended to uninstall _apt_ versions of:
+* It is **recommended** to uninstall _apt_ versions of:
     * Libav libraries (libavutil, libavformat, libavcodec, libavfilter, libavdevice, libswscale, libavresample)
-    * OpenCV (libopencv-dev)
     * LiveMedia (liblivemedia-dev)
-    * x264 (libx264-dev)
 
 NOTE: default (and recommended) installation path is _/usr/local/_
 
@@ -20,39 +18,16 @@ NOTE: default (and recommended) installation path is _/usr/local/_
     libsdl1.2-dev libtheora-dev libtool libva-dev libvdpau-dev libvorbis-dev libx11-dev \
     libxext-dev libxfixes-dev pkg-config texi2html zlib1g-dev libcppunit-dev yasm
 
-**x264**
-
-sudo apt-get install libx264-dev
-
-**libmp3lame**
-
-    sudo apt-get install libmp3lame-dev
-
-**libopus**
-
-    sudo apt-get install libopus-dev
-
-**libvpx**
-
-    sudo apt-get install libvpx-dev
-
-**libfdk_aac**
-
-    sudo apt-get install libfdk-aac-dev
-
 **FFMPEG**
 
     wget http://ffmpeg.org/releases/ffmpeg-2.5.4.tar.bz2
     tar xjvf ffmpeg-2.5.4.tar.bz2
     cd ffmpeg-2.5.4
-    ./configure --extra-libs="-ldl" --enable-gpl --enable-libass --enable-libtheora --enable-libvorbis \
+    ./configure --enable-gpl --enable-libass --enable-libtheora --enable-libvorbis \
     --enable-libx264 --enable-nonfree --enable-shared --enable-libopus --enable-libmp3lame \
     --enable-libvpx --enable-libfdk_aac
     make
     sudo make install
-
-## OpenCV
-    sudo apt-get install libopencv-dev opencv-data
 
 ## Live555
     wget http://www.live555.com/liveMedia/public/live555-latest.tar.gz
@@ -61,12 +36,6 @@ sudo apt-get install libx264-dev
     ./genMakefiles linux-with-shared-libraries 
     make
     sudo make install
-
-## Log4cplus
-    sudo apt-get install liblog4cplus-dev
-
-## Tinyxml2
-    sudo apt-get install libtinyxml2-dev
 
 # **Live Media Streamer**
 
