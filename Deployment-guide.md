@@ -30,7 +30,7 @@ As we can see, _Stream 0:0_ is video and _Stream 0:1_ is audio.
 
 Once we are streaming the sources, we can execute `testtranscoder`.
 
-    ./testranscoder -v 5004 -a 5006  
+    ./testtranscoder -v 5004 -a 5006  
 
 Output URIs (the test creates two identical sessions) can be seen in _stdout_. In order to play them, use `ffplay` or `vlc`      
     
