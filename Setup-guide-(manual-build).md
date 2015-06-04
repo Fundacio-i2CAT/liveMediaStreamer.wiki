@@ -5,10 +5,10 @@ The environment requirements to correctly install and deploy liveMediaStreamer.
 * g++4.8 compiler
 * It is **recommended** to uninstall _apt_ versions of:
     * Libav libraries (libavutil, libavformat, libavcodec, libavfilter, libavdevice, libswscale, libavresample):
-    apt-get remove --purge libavutil* libavformat* libavcodec* libavfilter* libavdevice* libswscale* libavresample*
+        apt-get remove --purge libavutil* libavformat* libavcodec* libavfilter* libavdevice* libswscale* libavresample*
 
     * LiveMedia (liblivemedia-dev):
-    apt-get remove --purge liblivemedia*
+        apt-get remove --purge liblivemedia*
 
 
 NOTE: default (and recommended) installation path is _/usr/local/_
