@@ -19,6 +19,11 @@ The environment requirements to correctly install and deploy liveMediaStreamer.
 NOTE: default (and recommended) installation path is _/usr/local/_
 
 # **Third-party libraries**
+
+Note: after compiling and installing any source code remember to:
+
+    sudo ldconfig
+
 ## Dependencies
 
     sudo apt-get update
@@ -27,6 +32,15 @@ NOTE: default (and recommended) installation path is _/usr/local/_
     libx264-dev  libmp3lame-dev  libopus-dev libvpx-dev libfdk-aac-dev liblog4cplus-dev \ 
     libtinyxml2-dev opencv-data libopencv-dev
 
+## x265 HEVC Encoder
+
+    sudo apt-get install mercurial cmake-curses-gui
+    hg clone https://bitbucket.org/multicoreware/x265
+    cd x265
+    cmake -G "Unix Makefiles" ./source
+    make
+    sudo make install 
+
 ## FFMPEG
 
     wget http://ffmpeg.org/releases/ffmpeg-2.5.4.tar.bz2
@@ -34,7 +48,7 @@ NOTE: default (and recommended) installation path is _/usr/local/_
     cd ffmpeg-2.5.4
     ./configure --enable-gpl --enable-libass --enable-libtheora --enable-libvorbis \
     --enable-libx264 --enable-nonfree --enable-shared --enable-libopus --enable-libmp3lame \
-    --enable-libvpx --enable-libfdk_aac
+    --enable-libvpx --enable-libfdk_aac --enable-libx265
     make
     sudo make install
 
