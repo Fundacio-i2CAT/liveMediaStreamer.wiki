@@ -43,9 +43,9 @@ Note: after compiling and installing any source code remember to:
 
 ## FFMPEG
 
-    wget http://ffmpeg.org/releases/ffmpeg-2.5.4.tar.bz2
-    tar xjvf ffmpeg-2.5.4.tar.bz2
-    cd ffmpeg-2.5.4
+    wget https://ffmpeg.org/releases/ffmpeg-snapshot.tar.bz2
+    tar xjvf ffmpeg-snapshot.tar.bz2
+    cd ffmpeg
     ./configure --enable-gpl --enable-libass --enable-libtheora --enable-libvorbis \
     --enable-libx264 --enable-nonfree --enable-shared --enable-libopus --enable-libmp3lame \
     --enable-libvpx --enable-libfdk_aac --enable-libx265­­ --enable­-ffplay --enable-sdl
