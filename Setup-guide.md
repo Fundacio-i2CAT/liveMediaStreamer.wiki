@@ -43,6 +43,8 @@ Note: after compiling and installing any source code remember to:
 
 ## FFMPEG
 
+Tested from in 2.5 ~ 3.0 ffmpeg versions
+
     wget https://ffmpeg.org/releases/ffmpeg-snapshot.tar.bz2
     tar xjvf ffmpeg-snapshot.tar.bz2
     cd ffmpeg
