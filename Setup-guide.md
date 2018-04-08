@@ -30,7 +30,7 @@ Note: after compiling and installing any source code remember to:
     sudo apt-get -y install git cmake autoconf automake build-essential libass-dev \
     libtheora-dev libtool libvorbis-dev pkg-config zlib1g-dev libcppunit-dev yasm \
     libx264-dev  libmp3lame-dev  libopus-dev libvpx-dev libfdk-aac-dev liblog4cplus-dev \
-    libtinyxml2-dev opencv-data libopencv-dev libsdl1.2-dev
+    libtinyxml2-dev opencv-data libopencv-dev libsdl2-dev
 
 ## x265 HEVC Encoder
 
